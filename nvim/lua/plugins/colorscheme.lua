@@ -10,6 +10,10 @@ return {
     "dchinmay2/alabaster.nvim",
     lazy = false,
   },
+  {
+    "edeneast/nightfox.nvim",
+    lazy = false,
+  },
 
   {
     "LazyVim/LazyVim",
