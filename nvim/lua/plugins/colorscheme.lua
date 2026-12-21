@@ -5,7 +5,6 @@ return {
       transparent_mode = true, -- make background transparent
     },
   },
-
   {
     "dchinmay2/alabaster.nvim",
     lazy = false,
@@ -14,11 +13,15 @@ return {
     "edeneast/nightfox.nvim",
     lazy = false,
   },
+  {
+    "rebelot/kanagawa.nvim",
+    lazy = false,
+  },
 
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "alabaster",
+      colorscheme = "kanagawa-dragon",
     },
   },
 }
